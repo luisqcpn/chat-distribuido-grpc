@@ -89,6 +89,6 @@ Resources:
           pip3 install grpcio grpcio-tools
 
           cd /home/ec2-user
-          git clone https://github.com/luisqcqn/chat-distribuido-grpc.git
+          git clone https://github.com/luisqcpn/chat-distribuido-grpc.git
           cd chat-distribuido-grpc/server
           nohup python3 chat_server.py > server.log 2>&1 &
