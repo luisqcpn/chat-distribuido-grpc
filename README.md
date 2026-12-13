@@ -8,7 +8,7 @@ Built for a Cloud Computing course.
 
 - Python 3.10+, gRPC, Protocol Buffers
 - AWS EC2, AWS CloudFormation (VPC, subnet, internet gateway, security group)
-- Ubuntu 22.04
+- Amazon Linux on EC2 (installed via `yum` in the template)
 
 ## Features
 
